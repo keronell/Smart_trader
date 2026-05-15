@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c ' *)",
+      "Bash(Out-File -Encoding utf8 -FilePath \"d:\\\\Programming\\\\Smart_trader\\\\_doc_text.txt\")",
+      "PowerShell(python -c \"import docx; print\\('python-docx available'\\)\" 2>&1)",
+      "PowerShell(pip install python-docx -q)",
+      "PowerShell(Get-ChildItem -Recurse \"d:\\\\Programming\\\\Smart_trader\" | Where-Object { -not $_.PSIsContainer } | Select-Object FullName)",
+      "PowerShell(New-Item -ItemType Directory -Force \"d:\\\\Programming\\\\Smart_trader\\\\data\\\\raw\")",
+      "PowerShell(New-Item -ItemType Directory -Force \"d:\\\\Programming\\\\Smart_trader\\\\data\\\\processed\")",
+      "PowerShell(New-Item -ItemType Directory -Force \"d:\\\\Programming\\\\Smart_trader\\\\notebooks\")",
+      "PowerShell(New-Item -ItemType Directory -Force \"d:\\\\Programming\\\\Smart_trader\\\\src\\\\data\")"
+    ]
+  }
+}
